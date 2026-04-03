@@ -185,7 +185,7 @@ print(model_zoo)
 # gpt_dialogue                   base
 ```
 
-Let’s see how to use models in LAVIS to perform inference on example data. We first load a sample image from local.
+Let's see how to use models in LAVIS to perform inference on example data. We first load a sample image from local.
 
 ```python
 import torch
@@ -326,3 +326,5 @@ If you have any questions, comments or suggestions, please do not hesitate to co
 
 ## License
 [BSD 3-Clause License](LICENSE.txt)
+
+Related project: [BLIP](https://github.com/salesforce/BLIP)
